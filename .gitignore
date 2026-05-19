@@ -1,0 +1,56 @@
+# 数据文件（大文件，不进 git）
+数据/
+结果/
+计算/
+
+# 个人/敏感信息
+个人信息/
+注册/
+生活/
+学习生活/
+
+# 投标文档（含敏感信息）
+投标/
+
+# PDF 和二进制文档
+*.pdf
+*.docx
+*.xlsx
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Stata 临时文件
+*.dta
+*.log
+*.smcl
+
+# LaTeX 临时文件
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 无关目录
+skill/
+
+# Claude Code 工作树
+.claude/worktrees/
